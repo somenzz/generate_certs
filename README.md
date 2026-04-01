@@ -47,7 +47,7 @@ When you execute the script, you will be prompted to enter specific details:
 The script will securely generate the following key files:
 
 - `my_rootCA.key` / `my_rootCA.pem`: Your newly created Root Certificate Authority files.
-- `server.key` / `server.crt`: The SSL certificate and private key to be used by your web server.
+- `server.key` / `server.crt`: The SSL certificate and private key to be used by your web server (if a domain is provided, these will be named e.g., `yourdomain.key` / `yourdomain.crt`).
 
 ---
 
@@ -82,7 +82,7 @@ To prevent browsers (Chrome, Edge, Safari, etc.) from showing "Not Secure" warni
 
 ## Deployment Configuration
 
-Now that your files are generated and your Root CA is trusted by your browser, deploy the server certificate (`server.crt`) and private key (`server.key`) to your local development server.
+Now that your files are generated and your Root CA is trusted by your browser, deploy the server certificate (e.g., `server.crt` or `yourdomain.crt`) and private key (e.g., `server.key` or `yourdomain.key`) to your local development server.
 
 - **Example config for Nginx:**
 

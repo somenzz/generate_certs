@@ -30,6 +30,12 @@ fi
 
 read -p "Enter the target server's local domain (Optional, e.g., dev.mycompany.local, press Enter to skip): " SERVER_DOMAIN
 
+if [ -n "$SERVER_DOMAIN" ]; then
+    SRV_KEY="${SERVER_DOMAIN}.key"
+    SRV_CSR="${SERVER_DOMAIN}.csr"
+    SRV_CERT="${SERVER_DOMAIN}.crt"
+fi
+
 echo ""
 
 # 2. Process Root CA

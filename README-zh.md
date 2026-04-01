@@ -47,7 +47,7 @@
 脚本将安全地生成以下密钥文件：
 
 - `my_rootCA.key` / `my_rootCA.pem`: 新创建的根证书 (Root CA) 文件。
-- `server.key` / `server.crt`: 供你的 Web 服务器使用的 SSL 证书和私钥。
+- `server.key` / `server.crt`: 供你的 Web 服务器使用的 SSL 证书和私钥（如果提供了域名，则会以该域名为前缀命名，如 `yourdomain.key` / `yourdomain.crt`）。
 
 ---
 
@@ -82,7 +82,7 @@
 
 ## 部署与配置
 
-现在文件已生成且根证书已被浏览器信任，接下来请将服务器证书 (`server.crt`) 和私钥 (`server.key`) 部署到你的本地开发服务器中。
+现在文件已生成且根证书已被浏览器信任，接下来请将服务器证书（如 `server.crt` 或 `yourdomain.crt`）和私钥（如 `server.key` 或 `yourdomain.key`）部署到你的本地开发服务器中。
 
 - **Nginx 配置示例:**
 

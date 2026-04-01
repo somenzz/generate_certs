@@ -30,6 +30,12 @@ fi
 
 read -p "请输入目标服务器的本地域名 (可选，例如 dev.mycompany.local，直接回车跳过): " SERVER_DOMAIN
 
+if [ -n "$SERVER_DOMAIN" ]; then
+    SRV_KEY="${SERVER_DOMAIN}.key"
+    SRV_CSR="${SERVER_DOMAIN}.csr"
+    SRV_CERT="${SERVER_DOMAIN}.crt"
+fi
+
 echo ""
 
 # 2. 处理 Root CA
